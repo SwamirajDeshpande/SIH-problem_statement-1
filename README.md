@@ -1,4 +1,4 @@
-# 🚀 PAIMANA Sentinel AI
+# 📡 PAIMANA Sentinel AI
 ### AI-Powered Predictive Analytics & Early Warning System for Infrastructure Project Monitoring
 
 **PAIMANA Sentinel AI** is an intelligent infrastructure monitoring and decision-support platform developed as part of the **Smart India Hackathon (SIH)**. It leverages Machine Learning and predictive analytics to identify potential project delays, forecast cost overruns, and generate explainable risk scores for central-sector infrastructure projects.
