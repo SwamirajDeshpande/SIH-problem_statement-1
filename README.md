@@ -275,3 +275,5 @@ Student | Computer Science and Engineering (AI & ML) at VIT Pune
 ## 📜 License
 
 This project is developed for educational, research, and hackathon purposes. A specific open-source license should be added to the repository before distributing it under an open-source license.
+
+⭐ If you find this project interesting, consider starring the repository.
