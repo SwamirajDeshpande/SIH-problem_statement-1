@@ -60,41 +60,7 @@ The system calculates a weighted risk score using four parameters:
 
 The platform follows a modular architecture connecting the dataset, machine learning pipeline, backend services, database, and interactive frontend.
 
-```text
-          PROJECT DATASET
-                 |
-                 ▼
-       FEATURE ENGINEERING
-                 |
-                 ▼
-       MACHINE LEARNING MODELS
-          /             \
-         ▼               ▼
-    DELAY MODEL      COST MODEL
-          \             /
-           ▼           ▼
-        RISK SCORING ENGINE
-                 |
-                 ▼
-          SHAP EXPLANATIONS
-                 |
-                 ▼
-          SQLITE DATABASE
-                 |
-                 ▼
-           FASTAPI BACKEND
-                 |
-       ┌─────────┼──────────┐
-       ▼         ▼          ▼
-   Dashboard  Simulator  AI Assistant
-       |         |          |
-       └─────────┼──────────┘
-                 ▼
-          REACT FRONTEND
-                 |
-                 ▼
-       REPORTS & ALERTS
-```
+<img src="screenshots/home.png" alt="System Architecture" width="800" style="border-radius: 8px; border: 1px solid #ddd; margin: 20px 0;"/>
 
 ---
 
