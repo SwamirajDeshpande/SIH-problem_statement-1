@@ -7,7 +7,7 @@ The platform helps decision-makers identify high-risk projects early, understand
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 | Module | Description |
 |---|---|
