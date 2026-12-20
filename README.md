@@ -258,7 +258,7 @@ To transform traditional infrastructure project monitoring into a proactive, dat
 **PAIMANA Sentinel AI aims to help decision-makers move from identifying project problems after they occur to anticipating risks before they escalate.**
 
 ---
-👨‍💻 Author
+## 👨‍💻 Author
 
 Swamiraj Deshpande
 
