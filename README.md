@@ -62,57 +62,31 @@ The platform follows a modular architecture connecting the dataset, machine lear
 
 <img src="System Architecture -SIH.png" alt="System Architecture" width="800" style="border-radius: 8px; border: 1px solid #ddd; margin: 20px 0;"/>
 
+```mermaid
+
 flowchart TD
-    %% Styling
-    classDef default fill:#e6f2ff,stroke:#c2dcf7,stroke-width:1px,color:#0f3866,rx:8,ry:8;
-    classDef db fill:#e6f2ff,stroke:#c2dcf7,stroke-width:1px,color:#0f3866;
+    A["Project Dataset (MoSPI PAIMANA + Synthetic Data)"] --> B["Data Preprocessing & Feature Engineering"]
+    B --> C["ML Models (XGBoost Delay & Cost)"]
+    C --> D["Risk Analysis (Risk Score + SHAP)"]
+    D --> DB[("SQLite Database")]
 
-    %% Nodes
-    A("Project Dataset<br/>MoSPI PAIMANA + Synthetic<br/>Data")
-    B("Data Preprocessing<br/>Feature Engineering")
-    C("Machine Learning Models<br/>XGBoost Delay & Cost")
-    D("Risk Analysis<br/>Risk Score + SHAP")
-    DB[("SQLite Database")]
+    DB <--> E["FastAPI Backend (REST APIs & Services)"]
+    E <--> F["React Frontend (Interactive Dashboard)"]
 
-    E("FastAPI Backend<br/>REST APIs & Services")
-    F("React Frontend<br/>Interactive Dashboard")
+    F --> G1["Command Center & Risk Radar"]
+    F --> G2["Project Intelligence & Analytics"]
+    F --> G3["Early Warning Alerts"]
+    F --> G4["What-if Simulator"]
+    F --> G5["AI Assistant"]
+    G5 --> G6["Local Answer Engine / Ollama LLM"]
+    F --> G7["PDF Reports"]
 
-    G1("Command Center & Risk Radar")
-    G2("Project Intelligence & Analytics")
-    G3("Early Warning Alerts")
-    G4("What-if Simulator")
-    G5("AI Assistant")
-    G6("Local Answer Engine /<br/>Optional Ollama LLM")
-    G7("PDF Reports")
-
-    %% Data & ML Pipeline
-    A --> B
-    B --> C
-    C --> D
-    D --> DB
-
-    %% Backend <-> DB & Frontend
-    DB <--> E
-    E <--> F
-
-    %% Frontend Features
-    F --> G1
-    F --> G2
-    F --> G3
-    F --> G4
-    F --> G5
-    G5 --> G6
-    F --> G7
-
-    %% Feature Calls to Backend
     G4 --> E
     G6 --> E
     G7 --> E
 
-    class DB db
-```[cite: 8]
+```
 
-Just paste that entire block (including the ```` ```mermaid ```` and ```` ``` ```` tags) into your `README.md` file, commit it, and GitHub will automatically render it as an interactive SVG diagram.
 ---
 
 ## 🛠️ Technology Stack
