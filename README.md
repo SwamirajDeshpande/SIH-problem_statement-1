@@ -293,8 +293,7 @@ Vishwakarma Institute of Technology, Pune
 
 **Smart India Hackathon (SIH)**
 
-### PAIMANA Sentinel AI
-*Predict. Monitor. Alert. Act.*
+### PAIMANA Sentinel AI- *Predict. Monitor. Alert. Act.*
 
 ---
 
