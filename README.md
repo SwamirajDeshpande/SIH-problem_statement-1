@@ -285,7 +285,8 @@ To transform traditional infrastructure project monitoring into a proactive, dat
 
 Swamiraj Deshpande
 
-Student | Computer Science and Engineering (AI & ML) at VIT Pune
+Student | Computer Science and Engineering (AI & ML) 
+VIT Pune
 
 ## 👨‍💻 Developed For
 
