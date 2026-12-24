@@ -112,6 +112,7 @@ flowchart TD
     class DB db
 ```[cite: 8]
 
+Just paste that entire block (including the ```` ```mermaid ```` and ```` ``` ```` tags) into your `README.md` file, commit it, and GitHub will automatically render it as an interactive SVG diagram.
 ---
 
 ## 🛠️ Technology Stack
